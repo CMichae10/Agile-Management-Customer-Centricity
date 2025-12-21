@@ -36,4 +36,4 @@ Virtueller Zwilling einer Bürolandschaft mit folgenden Komponenten:
   - Großraumbüro(Standard --> Push-to-Talk)
   - Schreibtische(0-4 Mitarbeitende mit freiem Zugang zueinander)
   - Meeting-Räume(Zugang durch Einladung und Scheduling-Funktion)
-  - Kaffeküche/Pausenraum mit spaßigen Gimmicks
+  - Kaffeeküche/Pausenraum mit spaßigen Gimmicks
