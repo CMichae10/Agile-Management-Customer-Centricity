@@ -12,3 +12,14 @@ PRIO 1: Permanenter Call mit allem
 PRIO 2: Mentoring Workshop
 
 PRIO 3: Teamseite / FAQ / Teamchat / Meet the Team Verantaltungen / AI-Buddy
+
+
+Problemstellung:
+Wie können Hybrid-/ oder Remote-Arbeitende aller Altersgruppen nach Berufsein/Umstieg (inkludiert acuh wechsel des Unternehmens oder Teams) in der neuen Arbeitsumgebung sowohl sozial und fachlich einfach Fuß fassen?
+
+Problemlösung:
+Virtueller Zwilling einer Bürolandschaft mit folgenden Komponenten:
+  - Großraumbüro(Standard --> Push-to-Talk)
+  - Schreibtische(0-4 Mitarbeitende mit freiem Zugang zueinander)
+  - Meeting-Räume(Zugang durch Einladung und Scheduling-Funktion)
+  - Kaffeküche/Pausenraum mit spaßigen Gimmicks
