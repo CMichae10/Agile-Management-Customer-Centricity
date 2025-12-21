@@ -10,8 +10,8 @@ Laurenz Petrick
 ### UX/UI-Designer:   
 Tobias Sontheimer
 ### Developer:        
-Johannes Beck
-Nils Ebner
+Johannes Beck /n
+Nils Ebner /n
 Conrad Michael
 
 
