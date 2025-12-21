@@ -1,1 +1,6 @@
 # Agile-Management-Customer-Centricity
+
+Access to Miro via:
+https://miro.com/welcomeonboard/MzlYVnlnMEdaRWhZSjVISmZ6VWNmN3JQQWR5TGdoUUNMcmNIMlpwR2Frc0V1K3d1NkJtbm9LYWkyYVJWdzF3dmV1NzFQWnNaKzFKakljUEp0TEFQZ0cwY3VtZUNDMy8vMzI3OEVFZVFlQmsvMnJ4MkNIMSt0THk5eHNpYlhKaXNhWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=985960619944
+
+
