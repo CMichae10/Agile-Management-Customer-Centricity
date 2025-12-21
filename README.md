@@ -21,8 +21,7 @@ https://miro.com/welcomeonboard/MzlYVnlnMEdaRWhZSjVISmZ6VWNmN3JQQWR5TGdoUUNMcmNI
 
 ## PRIORISIERUNG(21.12.2025):
 
-### PRIO 1: Permanenter Call mit allem
-(Virtual Office)
+### PRIO 1: Permanenter Call mit der Kollegschaft (Virtual Office)
 
 ### PRIO 2: Mentoring Workshop
 
