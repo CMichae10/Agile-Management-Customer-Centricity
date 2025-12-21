@@ -3,12 +3,16 @@
 
 ## DAS TEAM "Bildungselite"
 
-### PRODUCT OWNER:    Marvin Böhm
-### SCRUM-Master:     Laurenz Petrick
-### UX/UI-Designer:   Tobias Sontheimer
-### Developer:        Johannes Beck
-                  Nils Ebner
-                  Conrad Michael
+### PRODUCT OWNER:    
+Marvin Böhm
+### SCRUM-Master:     
+Laurenz Petrick
+### UX/UI-Designer:   
+Tobias Sontheimer
+### Developer:        
+Johannes Beck
+Nils Ebner
+Conrad Michael
 
 
 ## Access to Miro via:
